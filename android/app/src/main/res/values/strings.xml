@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Saras</string>
+    <string name="title_activity_main">Saras</string>
+    <string name="package_name">com.saras.robot</string>
+    <string name="custom_url_scheme">com.saras.robot</string>
+    <string name="a11y_description">يسمح لساراس بقراءة الشاشة والضغط والكتابة والرجوع عشان يتحكم في التلفون بالأوامر الصوتية</string>
+</resources>
